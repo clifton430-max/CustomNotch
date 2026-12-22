@@ -4,6 +4,16 @@ A small "notch" that you can drag anywhere on your Mac. It sticks to whichever s
 
 It lives in the menu bar and has no Dock icon.
 
+## Open and adjust the notch
+
+**1.** Hover over the notch to see the status rings. Click the pin at the top right to keep the panel open.
+
+![Expanded notch with battery, CPU and memory readings](docs/screenshots/panel.png)
+
+**2.** Open **Notch Settings** from the menu bar. Choose **Appearance & Size** to resize the notch or **Edge Presets** to adjust each side of the screen.
+
+![Notch Settings showing the current edge, size and customization options](docs/screenshots/settings.png)
+
 ## Requirements
 
 - macOS 14 (Sonoma) or newer
